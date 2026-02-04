@@ -1,0 +1,60 @@
+#gs-bubble {
+  position: absolute;
+  display: none;
+  z-index: 2147483647;
+  padding: 8px;
+  border-radius: 10px;
+  background: #111827;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-width: 200px;
+}
+
+#gs-ask {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6d28d9 0%, #7c3aed 100%);
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+#gs-ask:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.gs-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'><path d='M12 1.5l2.6 7.2 7.4 2.3-7.4 2.3L12 20.5l-2.6-7.2L2 10.9l7.4-2.3L12 1.5z' fill='%23ffffff'/></svg>") no-repeat center / contain;
+}
+
+.gs-status {
+  display: none;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #e5e7eb;
+  white-space: pre-wrap;
+  max-width: 320px;
+}
+
+.gs-status.success {
+  color: #a7f3d0;
+}
+
+.gs-status.error {
+  color: #fecaca;
+}
+
+.gs-status.info {
+  color: #93c5fd;
+}

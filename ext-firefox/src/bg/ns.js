@@ -1,0 +1,1 @@
+globalThis.GS = globalThis.GS || {};

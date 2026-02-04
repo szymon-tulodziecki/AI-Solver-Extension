@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>AI Solver - Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Solver</h1>
+    <p class="subtitle">Extension settings</p>
+
+    <div class="form-group">
+      <label for="provider">Provider:</label>
+      <select id="provider" class="select-field">
+        <option value="gemini">Google AI Studio</option>
+        <option value="groq">Groq (free tier)</option>
+        <option value="openrouter">OpenRouter (free + paid)</option>
+        <option value="openai">OpenAI (paid)</option>
+      </select>
+    </div>
+
+    <div class="info-box">
+      <div class="info-title">Notes</div>
+      <ul class="info-list">
+        <li>Models are loaded automatically for the selected provider (API key required).</li>
+        <li>Availability depends on your plan and quota.</li>
+      </ul>
+      <div class="info-title">Create API key</div>
+      <ul class="info-list">
+        <li><a href="https://aistudio.google.com/app/apikeys" target="_blank">Google AI Studio</a></li>
+        <li><a href="https://console.groq.com/keys" target="_blank">Groq</a></li>
+        <li><a href="https://openrouter.ai/keys" target="_blank">OpenRouter</a></li>
+        <li><a href="https://platform.openai.com/api-keys" target="_blank">OpenAI</a></li>
+      </ul>
+    </div>
+
+
+    <div class="form-group">
+      <label for="apiKey">API Key:</label>
+      <input type="password" id="apiKey" placeholder="sk-..." class="input-field">
+    </div>
+
+
+    <div class="form-group">
+      <label for="model">Model:</label>
+      <div class="row">
+        <select id="model" class="select-field"></select>
+        <button id="reloadModels" class="btn-test" type="button">Reload</button>
+      </div>
+      <input type="text" id="modelCustom" class="input-field hidden" placeholder="custom model id">
+    </div>
+
+    <div class="form-group">
+      <button id="save" class="btn-save">Save</button>
+      <button id="test" class="btn-test">Test API</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
